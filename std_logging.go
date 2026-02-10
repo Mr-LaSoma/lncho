@@ -69,13 +69,13 @@ func (log *Logger) Logf(l Level, format string, args ...any) {
 	fmt.Fprintf(log.output, format, args...)
 }
 
-// Log formats using the default [Logger] formats for its operands
-// and writes to the [Logger] output.
+// Logln formats using the default [Logger] formats for its operands
+// and writes to the [Logger] output with a return char at the end ("\n").
 //
 // example code:
 //
 //	log := GetInstance()
-//	log.Log(LEVEL_Info, "test")
+//	log.Logln(LEVEL_Info, "test")
 //
 // output:
 //
